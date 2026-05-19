@@ -1,0 +1,87 @@
+2026-05-19T09:50:34+0300 INFO: Запуск процесса из студии разработки. C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\process\fill_form.json
+2026-05-19T09:50:35+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\17d45e44-8a8c-4c7c-a2b7-62691e4e7203\text_to_log.py
+2026-05-19T09:50:35+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\17d45e44-8a8c-4c7c-a2b7-62691e4e7203\fill_form.py
+2026-05-19T09:50:35+0300 INFO: Завершение работы робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\17d45e44-8a8c-4c7c-a2b7-62691e4e7203\fill_form.py
+2026-05-19T09:50:35+0300 INFO: Завершение выполнения процесса. C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\process\fill_form.json
+2026-05-19T09:54:56+0300 INFO: Запуск процесса из студии разработки. C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\process\fill_form.json
+2026-05-19T09:54:57+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\c80c5cf5-4f2f-4ea8-a1d1-6d21488e2a6b\text_to_log.py
+2026-05-19T09:54:57+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\c80c5cf5-4f2f-4ea8-a1d1-6d21488e2a6b\fill_form.py
+2026-05-19T09:54:57+0300 INFO: Завершение работы робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\c80c5cf5-4f2f-4ea8-a1d1-6d21488e2a6b\fill_form.py
+2026-05-19T09:54:58+0300 INFO: Завершение выполнения процесса. C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\process\fill_form.json
+2026-05-19T09:55:08+0300 INFO: Запуск процесса из студии разработки. C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\process\fill_form.json
+2026-05-19T09:55:10+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\63709e1a-d77e-4ef9-80a7-53a192630350\text_to_log.py
+2026-05-19T09:55:10+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\63709e1a-d77e-4ef9-80a7-53a192630350\fill_form.py
+2026-05-19T09:55:10+0300 INFO: Завершение работы робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\63709e1a-d77e-4ef9-80a7-53a192630350\fill_form.py
+2026-05-19T09:55:10+0300 INFO: Завершение выполнения процесса. C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\process\fill_form.json
+2026-05-19T09:55:29+0300 INFO: Запуск процесса из студии разработки. C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\process\fill_form.json
+2026-05-19T09:55:30+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\580c7747-c923-4fa8-8115-8e8d20e5542a\text_to_log.py
+2026-05-19T09:55:30+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\580c7747-c923-4fa8-8115-8e8d20e5542a\fill_form.py
+2026-05-19T09:55:30+0300 INFO: Завершение работы робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\580c7747-c923-4fa8-8115-8e8d20e5542a\fill_form.py
+2026-05-19T09:55:31+0300 ERROR: Завершение выполнения процесса. C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\process\fill_form.json
+2026-05-19T09:55:49+0300 INFO: Запуск процесса из студии разработки. C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\process\Desktop_1.json
+2026-05-19T09:55:51+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\40502941-a12d-446f-a08c-1bc205e21b85\text_to_log.py
+2026-05-19T09:55:51+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\40502941-a12d-446f-a08c-1bc205e21b85\start_exe.py
+2026-05-19T09:55:53+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\40502941-a12d-446f-a08c-1bc205e21b85\read_excel.py
+2026-05-19T09:55:53+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\40502941-a12d-446f-a08c-1bc205e21b85\fill_form.py
+2026-05-19T09:55:53+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\40502941-a12d-446f-a08c-1bc205e21b85\check_table_row.py
+2026-05-19T09:55:53+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\40502941-a12d-446f-a08c-1bc205e21b85\Desktop_1.py
+2026-05-19T09:56:14+0300 ERROR: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\40502941-a12d-446f-a08c-1bc205e21b85\Desktop_1.py Ошибка: Find Control Timeout(10s): {Name: 'Form1', ClassName: 'WindowsForms10.Window.8.app.0.141b42a_r8_ad1', AutomationId: 'Form1', ControlType: WindowControl}
+2026-05-19T09:56:14+0300 Окно выполнения: Desktop_1: ERROR:  ["Find Control Timeout(10s): {Name: 'Form1', ClassName: 'WindowsForms10.Window.8.app.0.141b42a_r8_ad1', AutomationId: 'Form1', ControlType: WindowControl}"]
+2026-05-19T09:56:32+0300 ERROR: Завершение выполнения процесса. C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\process\Desktop_1.json
+2026-05-19T10:00:03+0300 INFO: Запуск процесса из студии разработки. C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\process\Desktop_1.json
+2026-05-19T10:00:04+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\e98b18fe-f330-48a8-8533-71a027ad1f74\text_to_log.py
+2026-05-19T10:00:04+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\e98b18fe-f330-48a8-8533-71a027ad1f74\start_exe.py
+2026-05-19T10:00:06+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\e98b18fe-f330-48a8-8533-71a027ad1f74\read_excel.py
+2026-05-19T10:00:06+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\e98b18fe-f330-48a8-8533-71a027ad1f74\fill_form.py
+2026-05-19T10:00:06+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\e98b18fe-f330-48a8-8533-71a027ad1f74\check_table_row.py
+2026-05-19T10:00:06+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\e98b18fe-f330-48a8-8533-71a027ad1f74\Desktop_1.py
+2026-05-19T10:00:34+0300 INFO: Завершение выполнения процесса. C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\process\Desktop_1.json
+2026-05-19T10:03:22+0300 INFO: Запуск процесса из студии разработки. C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\process\Desktop_1.json
+2026-05-19T10:03:23+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\21b87a67-6b52-4ffa-84b3-5e545530cf64\text_to_log.py
+2026-05-19T10:03:24+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\21b87a67-6b52-4ffa-84b3-5e545530cf64\start_exe.py
+2026-05-19T10:03:25+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\21b87a67-6b52-4ffa-84b3-5e545530cf64\read_excel.py
+2026-05-19T10:03:25+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\21b87a67-6b52-4ffa-84b3-5e545530cf64\fill_form.py
+2026-05-19T10:03:25+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\21b87a67-6b52-4ffa-84b3-5e545530cf64\check_table_row.py
+2026-05-19T10:03:25+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\21b87a67-6b52-4ffa-84b3-5e545530cf64\Desktop_1.py
+2026-05-19T10:04:54+0300 ERROR: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\21b87a67-6b52-4ffa-84b3-5e545530cf64\Desktop_1.py Ошибка: Find Control Timeout(10s): {Name: 'Form1', ClassName: 'WindowsForms10.Window.8.app.0.141b42a_r8_ad1', AutomationId: 'Form1', ControlType: WindowControl}
+2026-05-19T10:04:54+0300 Окно выполнения: Desktop_1: ERROR:  ["Find Control Timeout(10s): {Name: 'Form1', ClassName: 'WindowsForms10.Window.8.app.0.141b42a_r8_ad1', AutomationId: 'Form1', ControlType: WindowControl}"]
+2026-05-19T10:05:03+0300 ERROR: Завершение выполнения процесса. C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\process\Desktop_1.json
+2026-05-19T10:10:30+0300 INFO: Запуск процесса из студии разработки. C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\process\Desktop_1.json
+2026-05-19T10:10:32+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\7ee31b4c-0133-40b1-b2cb-708d5d11508d\text_to_log.py
+2026-05-19T10:10:32+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\7ee31b4c-0133-40b1-b2cb-708d5d11508d\start_exe.py
+2026-05-19T10:10:33+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\7ee31b4c-0133-40b1-b2cb-708d5d11508d\read_excel.py
+2026-05-19T10:10:33+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\7ee31b4c-0133-40b1-b2cb-708d5d11508d\fill_form.py
+2026-05-19T10:10:33+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\7ee31b4c-0133-40b1-b2cb-708d5d11508d\check_table_row.py
+2026-05-19T10:10:33+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\7ee31b4c-0133-40b1-b2cb-708d5d11508d\Desktop_1.py
+2026-05-19T10:10:54+0300 ERROR: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\7ee31b4c-0133-40b1-b2cb-708d5d11508d\Desktop_1.py Ошибка: Find Control Timeout(10s): {Name: 'Cardiology', ControlType: ListItemControl}
+2026-05-19T10:10:54+0300 Окно выполнения: Desktop_1: ERROR:  ["Find Control Timeout(10s): {Name: 'Cardiology', ControlType: ListItemControl}"]
+2026-05-19T10:11:03+0300 ERROR: Завершение выполнения процесса. C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\process\Desktop_1.json
+2026-05-19T10:11:12+0300 INFO: Запуск процесса из студии разработки. C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\process\Desktop_1.json
+2026-05-19T10:11:13+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\d3a49dd6-e70e-4092-8983-08b97a84583b\text_to_log.py
+2026-05-19T10:11:13+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\d3a49dd6-e70e-4092-8983-08b97a84583b\start_exe.py
+2026-05-19T10:11:15+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\d3a49dd6-e70e-4092-8983-08b97a84583b\read_excel.py
+2026-05-19T10:11:15+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\d3a49dd6-e70e-4092-8983-08b97a84583b\fill_form.py
+2026-05-19T10:11:15+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\d3a49dd6-e70e-4092-8983-08b97a84583b\check_table_row.py
+2026-05-19T10:11:15+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\d3a49dd6-e70e-4092-8983-08b97a84583b\Desktop_1.py
+2026-05-19T10:12:38+0300 ERROR: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\d3a49dd6-e70e-4092-8983-08b97a84583b\Desktop_1.py Ошибка: Find Control Timeout(10s): {Name: 'Neurology', ControlType: ListItemControl}
+2026-05-19T10:12:39+0300 Окно выполнения: Desktop_1: ERROR:  ["Find Control Timeout(10s): {Name: 'Neurology', ControlType: ListItemControl}"]
+2026-05-19T10:12:54+0300 ERROR: Завершение выполнения процесса. C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\process\Desktop_1.json
+2026-05-19T10:15:00+0300 INFO: Запуск процесса из студии разработки. C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\process\Desktop_1.json
+2026-05-19T10:15:01+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\33f5b2cd-694f-44cc-8320-b586d369efda\text_to_log.py
+2026-05-19T10:15:01+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\33f5b2cd-694f-44cc-8320-b586d369efda\start_exe.py
+2026-05-19T10:15:03+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\33f5b2cd-694f-44cc-8320-b586d369efda\read_excel.py
+2026-05-19T10:15:03+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\33f5b2cd-694f-44cc-8320-b586d369efda\fill_form.py
+2026-05-19T10:15:03+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\33f5b2cd-694f-44cc-8320-b586d369efda\check_table_row.py
+2026-05-19T10:15:03+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\33f5b2cd-694f-44cc-8320-b586d369efda\Desktop_1.py
+2026-05-19T10:16:25+0300 ERROR: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\33f5b2cd-694f-44cc-8320-b586d369efda\Desktop_1.py Ошибка: name 'count' is not defined
+2026-05-19T10:16:25+0300 Окно выполнения: Desktop_1: ERROR:  ["name 'count' is not defined"]
+2026-05-19T10:16:34+0300 ERROR: Завершение выполнения процесса. C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\process\Desktop_1.json
+2026-05-19T10:18:18+0300 INFO: Запуск процесса из студии разработки. C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\process\Desktop_1.json
+2026-05-19T10:18:19+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\306fd38d-b43b-4642-a8f9-62f825818c79\text_to_log.py
+2026-05-19T10:18:19+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\306fd38d-b43b-4642-a8f9-62f825818c79\start_exe.py
+2026-05-19T10:18:21+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\306fd38d-b43b-4642-a8f9-62f825818c79\read_excel.py
+2026-05-19T10:18:21+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\306fd38d-b43b-4642-a8f9-62f825818c79\fill_form.py
+2026-05-19T10:18:21+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\306fd38d-b43b-4642-a8f9-62f825818c79\check_table_row.py
+2026-05-19T10:18:21+0300 INFO: Старт робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\306fd38d-b43b-4642-a8f9-62f825818c79\Desktop_1.py
+2026-05-19T10:19:43+0300 INFO: Завершение работы робота: C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\resource\306fd38d-b43b-4642-a8f9-62f825818c79\Desktop_1.py
+2026-05-19T10:19:43+0300 INFO: Завершение выполнения процесса. C:\Users\Sasha\Desktop\PKS7\PR7_Герасименко_RPA_Desktop_p1_ Problem2_var8\process\Desktop_1.json

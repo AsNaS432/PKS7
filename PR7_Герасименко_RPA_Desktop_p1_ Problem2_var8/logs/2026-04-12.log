@@ -1,0 +1,108 @@
+2026-04-12T16:32:45+0300 INFO: Запуск процесса из студии разработки. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\process\Desktop_1.json
+2026-04-12T16:32:48+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\4ba3534a-c24e-4475-9d35-ad24782fa584\text_to_log.py
+2026-04-12T16:32:48+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\4ba3534a-c24e-4475-9d35-ad24782fa584\start_exe.py
+2026-04-12T16:32:56+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\4ba3534a-c24e-4475-9d35-ad24782fa584\read_excel.py
+2026-04-12T16:32:56+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\4ba3534a-c24e-4475-9d35-ad24782fa584\fill_form.py
+2026-04-12T16:32:56+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\4ba3534a-c24e-4475-9d35-ad24782fa584\check_table_row.py
+2026-04-12T16:32:56+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\4ba3534a-c24e-4475-9d35-ad24782fa584\Desktop_1.py
+2026-04-12T16:33:15+0300 ERROR: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\4ba3534a-c24e-4475-9d35-ad24782fa584\Desktop_1.py Ошибка: Find Control Timeout(10s): {Name: 'Europe', ClassName: 'Edit', ControlType: EditControl}
+2026-04-12T16:33:15+0300 Окно выполнения: Desktop_1: ERROR:  ["Find Control Timeout(10s): {Name: 'Europe', ClassName: 'Edit', ControlType: EditControl}"]
+2026-04-12T16:33:22+0300 ERROR: Завершение выполнения процесса. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\process\Desktop_1.json
+2026-04-12T16:39:38+0300 INFO: Запуск процесса из студии разработки. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\process\Desktop_1.json
+2026-04-12T16:39:38+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\47f64f17-39c9-4480-8f16-4d3bdac66f63\text_to_log.py
+2026-04-12T16:39:38+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\47f64f17-39c9-4480-8f16-4d3bdac66f63\start_exe.py
+2026-04-12T16:39:39+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\47f64f17-39c9-4480-8f16-4d3bdac66f63\read_excel.py
+2026-04-12T16:39:39+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\47f64f17-39c9-4480-8f16-4d3bdac66f63\fill_form.py
+2026-04-12T16:39:39+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\47f64f17-39c9-4480-8f16-4d3bdac66f63\check_table_row.py
+2026-04-12T16:39:39+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\47f64f17-39c9-4480-8f16-4d3bdac66f63\Desktop_1.py
+2026-04-12T16:39:58+0300 ERROR: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\47f64f17-39c9-4480-8f16-4d3bdac66f63\Desktop_1.py Ошибка: Find Control Timeout(10s): {Name: 'Europe', ClassName: 'Edit', ControlType: EditControl}
+2026-04-12T16:39:58+0300 Окно выполнения: Desktop_1: ERROR:  ["Find Control Timeout(10s): {Name: 'Europe', ClassName: 'Edit', ControlType: EditControl}"]
+2026-04-12T16:40:36+0300 ERROR: Завершение выполнения процесса. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\process\Desktop_1.json
+2026-04-12T16:45:19+0300 INFO: Запуск процесса из студии разработки. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\process\Desktop_1.json
+2026-04-12T16:45:19+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\fc98e688-8950-43c4-9922-7405eeff9bc5\text_to_log.py
+2026-04-12T16:45:19+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\fc98e688-8950-43c4-9922-7405eeff9bc5\start_exe.py
+2026-04-12T16:45:20+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\fc98e688-8950-43c4-9922-7405eeff9bc5\read_excel.py
+2026-04-12T16:45:20+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\fc98e688-8950-43c4-9922-7405eeff9bc5\fill_form.py
+2026-04-12T16:45:20+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\fc98e688-8950-43c4-9922-7405eeff9bc5\check_table_row.py
+2026-04-12T16:45:20+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\fc98e688-8950-43c4-9922-7405eeff9bc5\Desktop_1.py
+2026-04-12T16:45:39+0300 ERROR: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\fc98e688-8950-43c4-9922-7405eeff9bc5\Desktop_1.py Ошибка: Find Control Timeout(10s): {Name: 'Europe', ClassName: 'Edit', ControlType: EditControl}
+2026-04-12T16:45:39+0300 Окно выполнения: Desktop_1: ERROR:  ["Find Control Timeout(10s): {Name: 'Europe', ClassName: 'Edit', ControlType: EditControl}"]
+2026-04-12T16:45:42+0300 ERROR: Завершение выполнения процесса. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\process\Desktop_1.json
+2026-04-12T17:48:41+0300 INFO: Запуск процесса из студии разработки. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\process\Desktop_1.json
+2026-04-12T17:48:44+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\07968bce-6642-4d5e-ae42-c3f99e5218af\text_to_log.py
+2026-04-12T17:48:44+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\07968bce-6642-4d5e-ae42-c3f99e5218af\start_exe.py
+2026-04-12T17:48:49+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\07968bce-6642-4d5e-ae42-c3f99e5218af\read_excel.py
+2026-04-12T17:48:49+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\07968bce-6642-4d5e-ae42-c3f99e5218af\fill_form.py
+2026-04-12T17:48:49+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\07968bce-6642-4d5e-ae42-c3f99e5218af\check_table_row.py
+2026-04-12T17:48:49+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\07968bce-6642-4d5e-ae42-c3f99e5218af\Desktop_1.py
+2026-04-12T17:49:10+0300 ERROR: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\07968bce-6642-4d5e-ae42-c3f99e5218af\Desktop_1.py Ошибка: Find Control Timeout(10s): {Name: 'Form1', ClassName: 'WindowsForms10.Window.8.app.0.141b42a_r8_ad1', AutomationId: 'Form1', ControlType: WindowControl}
+2026-04-12T17:49:10+0300 Окно выполнения: Desktop_1: ERROR:  ["Find Control Timeout(10s): {Name: 'Form1', ClassName: 'WindowsForms10.Window.8.app.0.141b42a_r8_ad1', AutomationId: 'Form1', ControlType: WindowControl}"]
+2026-04-12T17:49:19+0300 ERROR: Завершение выполнения процесса. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\process\Desktop_1.json
+2026-04-12T17:49:35+0300 INFO: Запуск процесса из студии разработки. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\process\Desktop_1.json
+2026-04-12T17:49:36+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\9f850609-7d93-4321-be45-ad11bddfc015\text_to_log.py
+2026-04-12T17:49:36+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\9f850609-7d93-4321-be45-ad11bddfc015\start_exe.py
+2026-04-12T17:49:36+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\9f850609-7d93-4321-be45-ad11bddfc015\read_excel.py
+2026-04-12T17:49:36+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\9f850609-7d93-4321-be45-ad11bddfc015\fill_form.py
+2026-04-12T17:49:36+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\9f850609-7d93-4321-be45-ad11bddfc015\check_table_row.py
+2026-04-12T17:49:36+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\9f850609-7d93-4321-be45-ad11bddfc015\Desktop_1.py
+2026-04-12T17:49:55+0300 ERROR: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\9f850609-7d93-4321-be45-ad11bddfc015\Desktop_1.py Ошибка: Find Control Timeout(10s): {Name: 'Europe', ClassName: 'Edit', ControlType: EditControl}
+2026-04-12T17:49:55+0300 Окно выполнения: Desktop_1: ERROR:  ["Find Control Timeout(10s): {Name: 'Europe', ClassName: 'Edit', ControlType: EditControl}"]
+2026-04-12T17:50:44+0300 ERROR: Завершение выполнения процесса. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\process\Desktop_1.json
+2026-04-12T17:54:42+0300 INFO: Запуск процесса из студии разработки. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\process\Desktop_1.json
+2026-04-12T17:54:43+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\0ea43ca7-0f26-4a29-8cb2-df3d7054498b\text_to_log.py
+2026-04-12T17:54:43+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\0ea43ca7-0f26-4a29-8cb2-df3d7054498b\start_exe.py
+2026-04-12T17:54:44+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\0ea43ca7-0f26-4a29-8cb2-df3d7054498b\read_excel.py
+2026-04-12T17:54:44+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\0ea43ca7-0f26-4a29-8cb2-df3d7054498b\fill_form.py
+2026-04-12T17:54:44+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\0ea43ca7-0f26-4a29-8cb2-df3d7054498b\check_table_row.py
+2026-04-12T17:54:44+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\0ea43ca7-0f26-4a29-8cb2-df3d7054498b\Desktop_1.py
+2026-04-12T17:55:05+0300 ERROR: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\0ea43ca7-0f26-4a29-8cb2-df3d7054498b\Desktop_1.py Ошибка: Find Control Timeout(10s): {Name: 'Form1', ClassName: 'WindowsForms10.Window.8.app.0.141b42a_r8_ad1', AutomationId: 'Form1', ControlType: WindowControl}
+2026-04-12T17:55:05+0300 Окно выполнения: Desktop_1: ERROR:  ["Find Control Timeout(10s): {Name: 'Form1', ClassName: 'WindowsForms10.Window.8.app.0.141b42a_r8_ad1', AutomationId: 'Form1', ControlType: WindowControl}"]
+2026-04-12T17:55:09+0300 ERROR: Завершение выполнения процесса. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\process\Desktop_1.json
+2026-04-12T17:55:34+0300 INFO: Запуск процесса из студии разработки. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\process\Desktop_1.json
+2026-04-12T17:55:34+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\22864bc4-8489-4491-a2f5-d76dce9424a1\text_to_log.py
+2026-04-12T17:55:34+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\22864bc4-8489-4491-a2f5-d76dce9424a1\start_exe.py
+2026-04-12T17:55:35+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\22864bc4-8489-4491-a2f5-d76dce9424a1\read_excel.py
+2026-04-12T17:55:35+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\22864bc4-8489-4491-a2f5-d76dce9424a1\fill_form.py
+2026-04-12T17:55:35+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\22864bc4-8489-4491-a2f5-d76dce9424a1\check_table_row.py
+2026-04-12T17:55:35+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\22864bc4-8489-4491-a2f5-d76dce9424a1\Desktop_1.py
+2026-04-12T17:55:54+0300 ERROR: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\22864bc4-8489-4491-a2f5-d76dce9424a1\Desktop_1.py Ошибка: Find Control Timeout(10s): {Name: 'Europe', ClassName: 'Edit', ControlType: EditControl}
+2026-04-12T17:55:54+0300 Окно выполнения: Desktop_1: ERROR:  ["Find Control Timeout(10s): {Name: 'Europe', ClassName: 'Edit', ControlType: EditControl}"]
+2026-04-12T17:55:59+0300 ERROR: Завершение выполнения процесса. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\process\Desktop_1.json
+2026-04-12T17:59:07+0300 INFO: Запуск процесса из студии разработки. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\process\Desktop_1.json
+2026-04-12T17:59:07+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\ea697551-3a5f-4b34-a847-c45aae3b852d\text_to_log.py
+2026-04-12T17:59:07+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\ea697551-3a5f-4b34-a847-c45aae3b852d\start_exe.py
+2026-04-12T17:59:08+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\ea697551-3a5f-4b34-a847-c45aae3b852d\read_excel.py
+2026-04-12T17:59:08+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\ea697551-3a5f-4b34-a847-c45aae3b852d\fill_form.py
+2026-04-12T17:59:08+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\ea697551-3a5f-4b34-a847-c45aae3b852d\check_table_row.py
+2026-04-12T17:59:08+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\ea697551-3a5f-4b34-a847-c45aae3b852d\Desktop_1.py
+2026-04-12T17:59:20+0300 INFO: Завершение выполнения процесса. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\process\Desktop_1.json
+2026-04-12T17:59:39+0300 INFO: Запуск процесса из студии разработки. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\process\Desktop_1.json
+2026-04-12T17:59:39+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\42e8aa7f-cc81-4351-a4a7-df7e81c69695\text_to_log.py
+2026-04-12T17:59:39+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\42e8aa7f-cc81-4351-a4a7-df7e81c69695\start_exe.py
+2026-04-12T17:59:40+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\42e8aa7f-cc81-4351-a4a7-df7e81c69695\read_excel.py
+2026-04-12T17:59:40+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\42e8aa7f-cc81-4351-a4a7-df7e81c69695\fill_form.py
+2026-04-12T17:59:40+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\42e8aa7f-cc81-4351-a4a7-df7e81c69695\check_table_row.py
+2026-04-12T17:59:40+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\42e8aa7f-cc81-4351-a4a7-df7e81c69695\Desktop_1.py
+2026-04-12T17:59:58+0300 ERROR: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\42e8aa7f-cc81-4351-a4a7-df7e81c69695\Desktop_1.py Ошибка: Find Control Timeout(10s): {Name: 'Europe', ClassName: 'Edit', ControlType: EditControl}
+2026-04-12T17:59:58+0300 Окно выполнения: Desktop_1: ERROR:  ["Find Control Timeout(10s): {Name: 'Europe', ClassName: 'Edit', ControlType: EditControl}"]
+2026-04-12T18:01:02+0300 ERROR: Завершение выполнения процесса. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\process\Desktop_1.json
+2026-04-12T18:05:49+0300 INFO: Запуск процесса из студии разработки. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\process\Desktop_1.json
+2026-04-12T18:05:50+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\0ebbd25a-e80b-4aa4-9df5-15a462a99cbb\text_to_log.py
+2026-04-12T18:05:50+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\0ebbd25a-e80b-4aa4-9df5-15a462a99cbb\start_exe.py
+2026-04-12T18:05:51+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\0ebbd25a-e80b-4aa4-9df5-15a462a99cbb\read_excel.py
+2026-04-12T18:05:51+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\0ebbd25a-e80b-4aa4-9df5-15a462a99cbb\fill_form.py
+2026-04-12T18:05:51+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\0ebbd25a-e80b-4aa4-9df5-15a462a99cbb\check_table_row.py
+2026-04-12T18:05:51+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\0ebbd25a-e80b-4aa4-9df5-15a462a99cbb\Desktop_1.py
+2026-04-12T18:06:09+0300 ERROR: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\0ebbd25a-e80b-4aa4-9df5-15a462a99cbb\Desktop_1.py Ошибка: Find Control Timeout(10s): {Name: 'Europe', ClassName: 'Edit', ControlType: EditControl}
+2026-04-12T18:06:09+0300 Окно выполнения: Desktop_1: ERROR:  ["Find Control Timeout(10s): {Name: 'Europe', ClassName: 'Edit', ControlType: EditControl}"]
+2026-04-12T18:06:50+0300 ERROR: Завершение выполнения процесса. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\process\Desktop_1.json
+2026-04-12T19:17:42+0300 INFO: Запуск процесса из студии разработки. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\process\Desktop_1.json
+2026-04-12T19:17:42+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\5a29e739-9248-40ab-b2ae-b60ef1098ff1\text_to_log.py
+2026-04-12T19:17:42+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\5a29e739-9248-40ab-b2ae-b60ef1098ff1\start_exe.py
+2026-04-12T19:17:43+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\5a29e739-9248-40ab-b2ae-b60ef1098ff1\read_excel.py
+2026-04-12T19:17:43+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\5a29e739-9248-40ab-b2ae-b60ef1098ff1\fill_form.py
+2026-04-12T19:17:43+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\5a29e739-9248-40ab-b2ae-b60ef1098ff1\check_table_row.py
+2026-04-12T19:17:43+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\5a29e739-9248-40ab-b2ae-b60ef1098ff1\Desktop_1.py
+2026-04-12T19:18:01+0300 ERROR: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\resource\5a29e739-9248-40ab-b2ae-b60ef1098ff1\Desktop_1.py Ошибка: (-2147220991, 'Событие не смогло вызвать ни одного из абонентов', (None, None, None, 0, None))
+2026-04-12T19:18:01+0300 Окно выполнения: Desktop_1: ERROR:  ["(-2147220991, 'Событие не смогло вызвать ни одного из абонентов', (None, None, None, 0, None))"]
+2026-04-12T19:18:06+0300 ERROR: Завершение выполнения процесса. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem1_var14\process\Desktop_1.json

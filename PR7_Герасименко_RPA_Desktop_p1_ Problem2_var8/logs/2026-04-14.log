@@ -1,0 +1,84 @@
+2026-04-14T02:20:22+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\83e85a89-4293-423f-82f1-9035eeff6e4e\text_to_log.py
+2026-04-14T02:20:22+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\83e85a89-4293-423f-82f1-9035eeff6e4e\start_exe.py
+2026-04-14T02:20:28+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\83e85a89-4293-423f-82f1-9035eeff6e4e\read_excel.py
+2026-04-14T02:20:28+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\83e85a89-4293-423f-82f1-9035eeff6e4e\fill_form.py
+2026-04-14T02:20:28+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\83e85a89-4293-423f-82f1-9035eeff6e4e\check_table_row.py
+2026-04-14T02:20:28+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\83e85a89-4293-423f-82f1-9035eeff6e4e\Desktop_1.py
+2026-04-14T02:20:44+0300 ERROR: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\83e85a89-4293-423f-82f1-9035eeff6e4e\Desktop_1.py Ошибка: Find Control Timeout(10s): {Name: 'txtAgent', ClassName: 'WindowsForms10.EDIT.app.0.141b42a_r8_ad1', AutomationId: 'txtAgent', ControlType: EditControl}
+2026-04-14T02:34:59+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\56e8c8a4-af5b-469a-87b8-21092b21ebaf\text_to_log.py
+2026-04-14T02:34:59+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\56e8c8a4-af5b-469a-87b8-21092b21ebaf\start_exe.py
+2026-04-14T02:35:00+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\56e8c8a4-af5b-469a-87b8-21092b21ebaf\read_excel.py
+2026-04-14T02:35:00+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\56e8c8a4-af5b-469a-87b8-21092b21ebaf\fill_form.py
+2026-04-14T02:35:00+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\56e8c8a4-af5b-469a-87b8-21092b21ebaf\check_table_row.py
+2026-04-14T02:35:00+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\56e8c8a4-af5b-469a-87b8-21092b21ebaf\Desktop_1.py
+2026-04-14T02:35:21+0300 ERROR: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\56e8c8a4-af5b-469a-87b8-21092b21ebaf\Desktop_1.py Ошибка: (-2147220991, 'Событие не смогло вызвать ни одного из абонентов', (None, None, None, 0, None))
+2026-04-14T13:11:52+0300 INFO: Запуск процесса из студии разработки. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\process\Desktop_1.json
+2026-04-14T13:11:53+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\b5277897-4dd0-4137-bee8-36cf2477955b\text_to_log.py
+2026-04-14T13:11:53+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\b5277897-4dd0-4137-bee8-36cf2477955b\start_exe.py
+2026-04-14T13:11:56+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\b5277897-4dd0-4137-bee8-36cf2477955b\read_excel.py
+2026-04-14T13:11:56+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\b5277897-4dd0-4137-bee8-36cf2477955b\fill_form.py
+2026-04-14T13:11:56+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\b5277897-4dd0-4137-bee8-36cf2477955b\check_table_row.py
+2026-04-14T13:11:56+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\b5277897-4dd0-4137-bee8-36cf2477955b\Desktop_1.py
+2026-04-14T13:12:24+0300 ERROR: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\b5277897-4dd0-4137-bee8-36cf2477955b\Desktop_1.py Ошибка: Find Control Timeout(10s): {Name: 'High', ControlType: ListItemControl}
+2026-04-14T13:12:24+0300 Окно выполнения: Desktop_1: ERROR:  ["Find Control Timeout(10s): {Name: 'High', ControlType: ListItemControl}"]
+2026-04-14T13:12:42+0300 ERROR: Завершение выполнения процесса. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\process\Desktop_1.json
+2026-04-14T13:13:56+0300 INFO: Запуск процесса из студии разработки. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\process\fill_form.json
+2026-04-14T13:13:56+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\88b2a1ff-a575-4c76-84cc-ee8504aecc7c\text_to_log.py
+2026-04-14T13:13:56+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\88b2a1ff-a575-4c76-84cc-ee8504aecc7c\fill_form.py
+2026-04-14T13:13:56+0300 INFO: Завершение работы робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\88b2a1ff-a575-4c76-84cc-ee8504aecc7c\fill_form.py
+2026-04-14T13:13:57+0300 INFO: Завершение выполнения процесса. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\process\fill_form.json
+2026-04-14T13:14:02+0300 INFO: Запуск процесса из студии разработки. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\process\Desktop_1.json
+2026-04-14T13:14:03+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\63fcb585-0c8e-4a82-808e-e58f5af5761a\text_to_log.py
+2026-04-14T13:14:03+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\63fcb585-0c8e-4a82-808e-e58f5af5761a\start_exe.py
+2026-04-14T13:14:04+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\63fcb585-0c8e-4a82-808e-e58f5af5761a\read_excel.py
+2026-04-14T13:14:04+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\63fcb585-0c8e-4a82-808e-e58f5af5761a\fill_form.py
+2026-04-14T13:14:04+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\63fcb585-0c8e-4a82-808e-e58f5af5761a\check_table_row.py
+2026-04-14T13:14:04+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\63fcb585-0c8e-4a82-808e-e58f5af5761a\Desktop_1.py
+2026-04-14T13:14:32+0300 ERROR: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\63fcb585-0c8e-4a82-808e-e58f5af5761a\Desktop_1.py Ошибка: Find Control Timeout(10s): {Name: 'High', ControlType: ListItemControl}
+2026-04-14T13:14:32+0300 Окно выполнения: Desktop_1: ERROR:  ["Find Control Timeout(10s): {Name: 'High', ControlType: ListItemControl}"]
+2026-04-14T13:14:42+0300 ERROR: Завершение выполнения процесса. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\process\Desktop_1.json
+2026-04-14T13:18:38+0300 INFO: Запуск процесса из студии разработки. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\process\Desktop_1.json
+2026-04-14T13:18:39+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\8e181038-5377-48da-b16d-d6f7258ae6d3\text_to_log.py
+2026-04-14T13:18:39+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\8e181038-5377-48da-b16d-d6f7258ae6d3\start_exe.py
+2026-04-14T13:18:40+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\8e181038-5377-48da-b16d-d6f7258ae6d3\read_excel.py
+2026-04-14T13:18:40+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\8e181038-5377-48da-b16d-d6f7258ae6d3\fill_form.py
+2026-04-14T13:18:40+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\8e181038-5377-48da-b16d-d6f7258ae6d3\check_table_row.py
+2026-04-14T13:18:40+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\8e181038-5377-48da-b16d-d6f7258ae6d3\Desktop_1.py
+2026-04-14T13:19:08+0300 ERROR: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\8e181038-5377-48da-b16d-d6f7258ae6d3\Desktop_1.py Ошибка: Find Control Timeout(10s): {Name: 'High', ControlType: ListItemControl}
+2026-04-14T13:19:08+0300 Окно выполнения: Desktop_1: ERROR:  ["Find Control Timeout(10s): {Name: 'High', ControlType: ListItemControl}"]
+2026-04-14T13:19:27+0300 ERROR: Завершение выполнения процесса. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\process\Desktop_1.json
+2026-04-14T13:20:53+0300 INFO: Запуск процесса из студии разработки. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\process\Desktop_1.json
+2026-04-14T13:20:54+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\97801d61-ca62-47b2-964e-b581cc5b17da\text_to_log.py
+2026-04-14T13:20:54+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\97801d61-ca62-47b2-964e-b581cc5b17da\start_exe.py
+2026-04-14T13:20:55+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\97801d61-ca62-47b2-964e-b581cc5b17da\read_excel.py
+2026-04-14T13:20:55+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\97801d61-ca62-47b2-964e-b581cc5b17da\fill_form.py
+2026-04-14T13:20:55+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\97801d61-ca62-47b2-964e-b581cc5b17da\check_table_row.py
+2026-04-14T13:20:55+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\97801d61-ca62-47b2-964e-b581cc5b17da\Desktop_1.py
+2026-04-14T13:21:17+0300 INFO: Завершение выполнения процесса. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\process\Desktop_1.json
+2026-04-14T13:21:21+0300 INFO: Запуск процесса из студии разработки. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\process\Desktop_1.json
+2026-04-14T13:21:22+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\95827632-44b8-4088-9745-34e88ecbaa4c\text_to_log.py
+2026-04-14T13:21:22+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\95827632-44b8-4088-9745-34e88ecbaa4c\start_exe.py
+2026-04-14T13:21:24+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\95827632-44b8-4088-9745-34e88ecbaa4c\read_excel.py
+2026-04-14T13:21:24+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\95827632-44b8-4088-9745-34e88ecbaa4c\fill_form.py
+2026-04-14T13:21:24+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\95827632-44b8-4088-9745-34e88ecbaa4c\check_table_row.py
+2026-04-14T13:21:24+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\95827632-44b8-4088-9745-34e88ecbaa4c\Desktop_1.py
+2026-04-14T13:21:30+0300 INFO: Завершение выполнения процесса. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\process\Desktop_1.json
+2026-04-14T13:21:43+0300 INFO: Запуск процесса из студии разработки. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\process\Desktop_1.json
+2026-04-14T13:21:44+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\578e2637-fb1e-4d36-bc8f-132b8d21dcb2\text_to_log.py
+2026-04-14T13:21:44+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\578e2637-fb1e-4d36-bc8f-132b8d21dcb2\start_exe.py
+2026-04-14T13:21:46+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\578e2637-fb1e-4d36-bc8f-132b8d21dcb2\read_excel.py
+2026-04-14T13:21:46+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\578e2637-fb1e-4d36-bc8f-132b8d21dcb2\fill_form.py
+2026-04-14T13:21:46+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\578e2637-fb1e-4d36-bc8f-132b8d21dcb2\check_table_row.py
+2026-04-14T13:21:46+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\578e2637-fb1e-4d36-bc8f-132b8d21dcb2\Desktop_1.py
+2026-04-14T13:22:13+0300 ERROR: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\578e2637-fb1e-4d36-bc8f-132b8d21dcb2\Desktop_1.py Ошибка: Find Control Timeout(10s): {Name: 'High', ControlType: ListItemControl}
+2026-04-14T13:22:13+0300 Окно выполнения: Desktop_1: ERROR:  ["Find Control Timeout(10s): {Name: 'High', ControlType: ListItemControl}"]
+2026-04-14T13:22:20+0300 ERROR: Завершение выполнения процесса. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\process\Desktop_1.json
+2026-04-14T13:23:42+0300 INFO: Запуск процесса из студии разработки. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\process\Desktop_1.json
+2026-04-14T13:23:43+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\1138dacc-1d18-4cae-9173-dcf2e5975cf7\text_to_log.py
+2026-04-14T13:23:43+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\1138dacc-1d18-4cae-9173-dcf2e5975cf7\start_exe.py
+2026-04-14T13:23:45+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\1138dacc-1d18-4cae-9173-dcf2e5975cf7\read_excel.py
+2026-04-14T13:23:45+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\1138dacc-1d18-4cae-9173-dcf2e5975cf7\fill_form.py
+2026-04-14T13:23:45+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\1138dacc-1d18-4cae-9173-dcf2e5975cf7\check_table_row.py
+2026-04-14T13:23:45+0300 INFO: Старт робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\1138dacc-1d18-4cae-9173-dcf2e5975cf7\Desktop_1.py
+2026-04-14T13:25:23+0300 INFO: Завершение работы робота: C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\resource\1138dacc-1d18-4cae-9173-dcf2e5975cf7\Desktop_1.py
+2026-04-14T13:25:23+0300 INFO: Завершение выполнения процесса. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\process\Desktop_1.json

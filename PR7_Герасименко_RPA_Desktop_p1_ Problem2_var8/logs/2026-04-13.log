@@ -1,0 +1,6 @@
+2026-04-14T02:20:21+0300 INFO: Запуск процесса из студии разработки. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\process\Desktop_1.json
+2026-04-14T02:20:44+0300 Окно выполнения: Desktop_1: ERROR:  ["Find Control Timeout(10s): {Name: 'txtAgent', ClassName: 'WindowsForms10.EDIT.app.0.141b42a_r8_ad1', AutomationId: 'txtAgent', ControlType: EditControl}"]
+2026-04-14T02:20:47+0300 ERROR: Завершение выполнения процесса. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\process\Desktop_1.json
+2026-04-14T02:34:58+0300 INFO: Запуск процесса из студии разработки. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\process\Desktop_1.json
+2026-04-14T02:35:21+0300 Окно выполнения: Desktop_1: ERROR:  ["(-2147220991, 'Событие не смогло вызвать ни одного из абонентов', (None, None, None, 0, None))"]
+2026-04-14T02:35:26+0300 ERROR: Завершение выполнения процесса. C:\RPA\PR7_Коржевина_RPA_Desktop_p1_ Problem2_var14\process\Desktop_1.json
